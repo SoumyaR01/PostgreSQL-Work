@@ -1,0 +1,49 @@
+what topics are there in basics and advanced..logically i would say whatever next seems logicak you cn do. I have listed the flow if it seems logicak for you you can continue like below
+Basic SQL Commands
+Connecting to PostgreSQL
+Creating a Database
+Creating Tables
+Basic Data Types
+Inserting Data
+Querying Data (SELECT)
+Updating Data
+Deleting Data
+Basic Query Clauses (WHERE, ORDER BY, LIMIT)
+
+
+Advanced SQL Commands
+Joins (INNER JOIN, LEFT JOIN, RIGHT JOIN, FULL JOIN)
+Grouping Data (GROUP BY, HAVING)
+Subqueries
+Set Operations (UNION, INTERSECT, EXCEPT)
+Window Functions
+Data Modeling and Design
+Normalization
+Primary and Foreign Keys
+Indexes
+Constraints (UNIQUE, CHECK, DEFAULT)
+Functions and Procedures
+Creating and Using Functions
+Stored Procedures
+Triggers
+Advanced Topics
+Views
+Transactions and Concurrency Control
+Backup and Restore
+Performance Tuning
+Security (Roles, Privileges)
+Extensions and Modules
+Working with PostgreSQL in Applications
+Connecting PostgreSQL with Python (psycopg2)
+Connecting PostgreSQL with Java (JDBC)
+Connecting PostgreSQL with PHP
+Using PostgreSQL with Web Frameworks (Django, Flask)
+PostgreSQL Administration
+Configuring PostgreSQL
+Monitoring and Logging
+Replication and High Availability
+Upgrading PostgreSQL
+Tools and Interfaces
+psql Command Line Tool
+pgAdmin
+DBeaver 
